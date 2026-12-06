@@ -1,7 +1,16 @@
 ---
+description: "2026年5月17日（日）、調布・天神通りの風舎 by FUSHATHÉにて開催した「サズと旅するトルコ」。トルコの7地域とアゼルバイジャンの民謡をサズの演奏とお話で紹介しました。"
 title: "2026/05/17 サズと旅するトルコ in 風舎by FUSHATHÉ"
 date: 2026-05-06T22:00:00+09:00
 event_date: 2026-05-17
+location_name: "風舎 by FUSHATHÉ"
+location_address: "布田1-34-2"
+location_postal: "182-0024"
+door_time: "19:00"
+start_time: "19:30"
+price: 2000
+organizer: "風舎 by FUSHATHÉ"
+organizer_url: "https://www.instagram.com/fushathe_chofu/"
 tags:
   - 演奏
 ---

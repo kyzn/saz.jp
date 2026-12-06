@@ -1,0 +1,5 @@
+{{- /* Returns the soonest concert whose event_date is today or later (by build date), or nil. */ -}}
+{{- $today := now.Format "2006-01-02" -}}
+{{- $up := where (where site.RegularPages "Section" "concert") "Params.event_date" ">=" $today -}}
+{{- $next := index ($up.ByParam "event_date") 0 -}}
+{{- return $next -}}

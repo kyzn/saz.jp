@@ -1,7 +1,20 @@
 ---
+description: "2026年12月20日（日）19:30開演、調布・天神通りの風舎 by FUSHATHÉにて。トルコの弦楽器サズの演奏とお話でトルコ各地をめぐる「サズと旅するトルコ」第2弾。料金2,000円＋ワンドリンク。"
 title: "2026/12/20 サズと旅するトルコ Vol.2 in 風舎by FUSHATHÉ"
 date: 2026-12-06T12:00:00+09:00
 event_date: 2026-12-20
+event_name: "サズと旅するトルコ Vol.2"
+event_time: "開場 19:00 / 開演 19:30"
+venue: "風舎 by FUSHATHÉ（調布・天神通り）"
+poster: /images/2026fusha2poster1.jpg
+location_name: "風舎 by FUSHATHÉ"
+location_address: "布田1-34-2"
+location_postal: "182-0024"
+door_time: "19:00"
+start_time: "19:30"
+price: 2000
+organizer: "風舎 by FUSHATHÉ"
+organizer_url: "https://www.instagram.com/fushathe_chofu/"
 tags:
   - 演奏
 ---

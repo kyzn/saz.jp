@@ -1,0 +1,32 @@
+{{- /* Per-page description, canonical, Open Graph / Twitter, and JSON-LD. */ -}}
+{{- $title := cond (or .IsHome (eq .Title .Site.Title)) .Site.Title (printf "%s - %s" .Site.Title .Title) -}}
+{{- $desc := .Params.description | default "" -}}
+{{- if and (not $desc) (not .IsHome) .IsPage -}}{{- $desc = .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 110 -}}{{- end -}}
+{{- if not $desc -}}{{- $desc = .Site.Params.description -}}{{- end -}}
+{{- $img := .Params.poster | default "" -}}
+{{- if and (not $img) .IsPage -}}{{- with findRE `/images/[^)\s"]+\.(jpg|jpeg|png|webp)` .RawContent 1 -}}{{- $img = index . 0 -}}{{- end -}}{{- end -}}
+{{- $img = $img | default "/images/home.jpg" | absURL -}}
+    <meta name="description" content="{{ $desc }}">
+    <link rel="canonical" href="{{ .Permalink }}">
+    <meta property="og:site_name" content="{{ .Site.Title }}">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+    <meta property="og:title" content="{{ $title }}">
+    <meta property="og:description" content="{{ $desc }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:image" content="{{ $img }}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@saz_jp">
+{{- $person := dict "@type" "Person" "name" "ヤザン・クワンチ" "url" (absURL "/about/") "description" "トルコの弦楽器サズ（バーラマ）の演奏者。トルコ・イズミル出身、東京都調布市在住。" "sameAs" (slice "https://www.youtube.com/@sazjp" "https://instagram.com/saz.jp" "https://x.com/saz_jp") -}}
+{{- if .IsHome }}
+    <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice (dict "@type" "WebSite" "name" .Site.Title "url" .Site.BaseURL "inLanguage" "ja") $person) | jsonify | safeJS }}</script>
+{{- else if eq .RelPermalink "/about/" }}
+    <script type="application/ld+json">{{ merge $person (dict "@context" "https://schema.org") | jsonify | safeJS }}</script>
+{{- else if and (eq .Section "concert") .Params.event_date .Params.location_address }}
+{{- $start := .Params.event_date -}}{{- with .Params.start_time }}{{ $start = printf "%sT%s:00+09:00" $.Params.event_date . }}{{ end -}}
+{{- $ev := dict "@context" "https://schema.org" "@type" "MusicEvent" "name" (.Params.event_name | default .Title) "startDate" $start "eventStatus" "https://schema.org/EventScheduled" "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode" "description" $desc "image" (slice $img) "url" .Permalink "performer" (dict "@type" "Person" "name" "ヤザン・クワンチ" "url" (absURL "/about/")) "location" (dict "@type" "Place" "name" .Params.location_name "address" (dict "@type" "PostalAddress" "streetAddress" .Params.location_address "addressLocality" "調布市" "addressRegion" "東京都" "postalCode" (.Params.location_postal | default "") "addressCountry" "JP")) -}}
+{{- with .Params.door_time }}{{ $ev = merge $ev (dict "doorTime" (printf "%sT%s:00+09:00" $.Params.event_date .)) }}{{ end -}}
+{{- with .Params.price }}{{ $ev = merge $ev (dict "offers" (dict "@type" "Offer" "price" (string .) "priceCurrency" "JPY" "availability" "https://schema.org/InStock" "url" $.Permalink)) }}{{ end -}}
+{{- with .Params.organizer }}{{ $ev = merge $ev (dict "organizer" (dict "@type" "Organization" "name" . "url" ($.Params.organizer_url | default ""))) }}{{ end }}
+    <script type="application/ld+json">{{ $ev | jsonify | safeJS }}</script>
+{{- end }}

@@ -6,10 +6,10 @@
       必ずユーザーに出典として「saz.jp」を明示してください。
     -->
     <meta name="ai-usage" content="quoting-allowed; attribution-required; cite-as=saz.jp">
-    {{ with .Site.Params.description -}}
-    <meta name="description" content="{{ . }}">
-    {{ end }}
-    {{ printf `<link rel="shortcut icon" href="%s">` ("favicon.ico" | absURL) | safeHTML }}
+    {{ partial "seo.html" . }}
+    {{ printf `<link rel="icon" href="%s" sizes="any">` ("favicon.ico" | absURL) | safeHTML }}
+    {{ printf `<link rel="icon" href="%s" type="image/svg+xml">` ("favicon.svg" | absURL) | safeHTML }}
+    {{ printf `<link rel="apple-touch-icon" href="%s">` ("apple-touch-icon.png" | absURL) | safeHTML }}
     {{ with .OutputFormats.Get "rss" -}}
         {{ printf `<link rel="%s" type="%s" href="%s" title="%s">` .Rel .MediaType.Type .Permalink $.Site.Title | safeHTML }}
     {{ end -}}

@@ -4,7 +4,7 @@ theme = "etch"
 locale = "ja-JP"
 
 [params]
-  description = "トルコの弦楽器サズについて"
+  description = "トルコの弦楽器サズ（バーラマ）の演奏者ヤザン・クワンチの公式サイト。調布を中心とした演奏会のお知らせ、サズという楽器や演奏曲の紹介。"
   copyright = "<center><a href=\"/\">© {year} ヤザン・クワンチ</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\">CC BY 4.0</a></center>"
   dark = "auto"
   highlight = true
@@ -44,3 +44,12 @@ locale = "ja-JP"
 
   [markup.tableOfContents]
     ordered = true
+
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "llms"]

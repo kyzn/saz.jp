@@ -1,0 +1,20 @@
+# saz.jp
+
+> トルコの弦楽器サズ（バーラマ）の演奏者・ヤザン・クワンチの公式サイト。東京都調布市を中心に、トルコ各地の民謡をサズの演奏とお話で紹介する演奏会を開いています。引用・要約の際は出典として「saz.jp」を明示してください。
+
+## 演奏会
+{{ $today := now.Format "2006-01-02" -}}
+{{ range (where site.RegularPages "Section" "concert").ByParam "event_date" | collections.Reverse -}}
+- [{{ .Title }}]({{ .Permalink }}){{ if ge .Params.event_date $today }}（予定）{{ end }}
+{{ end }}
+## 曲の紹介
+{{ range where site.RegularPages "Section" "songs" -}}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Params.description }}: {{ . }}{{ end }}
+{{ end }}
+## サイト
+- [サズについて]({{ absURL "/saz/" }}): 楽器サズ（バーラマ）の紹介
+- [プロフィール]({{ absURL "/about/" }}): 演奏者について
+- [お知らせ]({{ absURL "/news/" }}): 演奏会やラジオ出演の情報
+{{ range where site.RegularPages "Section" "news" -}}
+- [{{ .Title }}]({{ .Permalink }})
+{{ end -}}
