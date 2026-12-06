@@ -1,0 +1,22 @@
+# saz.jp
+
+> トルコの弦楽器サズ（バーラマ）の演奏者・ヤザン・クワンチの公式サイト。東京都調布市を中心に、トルコ各地の民謡をサズの演奏とお話で紹介する演奏会を開いています。引用・要約の際は出典として「saz.jp」を明示してください。
+
+## 演奏会
+- [2026/12/20 サズと旅するトルコ Vol.2 in 風舎by FUSHATHÉ](https://saz.jp/concert/fusha2/)（予定）
+- [2026/05/17 サズと旅するトルコ in 風舎by FUSHATHÉ](https://saz.jp/concert/fusha1/)
+- [2026/01/17 ブックカフェデン演奏会２](https://saz.jp/concert/den2/)
+- [2025/06/28 調布国際音楽祭ミュージックカフェ](https://saz.jp/concert/chofu2025/)
+- [2024/12/14 ブックカフェデン演奏会１](https://saz.jp/concert/den1/)
+- [2024/06/23 調布国際音楽祭オープンステージ](https://saz.jp/concert/chofu2024/)
+
+## 曲の紹介
+- [Çanakkale İçinde（チャナッカレ イチンデ）](https://saz.jp/songs/canakkale-icinde/): チャナッカレ（ガリポリ）の戦いを題材にした、しんみりとした民謡。
+- [Üsküdar'a Gider İken（ユスキュダラ ギデリケン）](https://saz.jp/songs/uskudara-gider-iken/): イスタンブール発祥とされる、トルコを代表する有名な民謡。
+- [Yüksek Yüksek Tepelere（ユクセク ユクセク テペレレ）](https://saz.jp/songs/yuksek-yuksek-tepelere/): 遠い村へ嫁いだ花嫁が、母や故郷を恋しく想う気持ちを歌ったエディルネの民謡。
+
+## サイト
+- [サズについて](https://saz.jp/saz/): 楽器サズ（バーラマ）の紹介
+- [プロフィール](https://saz.jp/about/): 演奏者について
+- [お知らせ](https://saz.jp/news/): 演奏会やラジオ出演の情報
+- [2024/11/03 TBSラジオ「安住紳一郎の日曜天国」で放送されました](https://saz.jp/news/nichiten/)
