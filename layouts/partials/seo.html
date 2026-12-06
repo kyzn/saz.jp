@@ -25,10 +25,10 @@
 {{- else if and (eq .Section "concert") .Params.event_date .Params.location_address }}
 {{- $start := .Params.event_date -}}{{- with .Params.start_time }}{{ $start = printf "%sT%s:00+09:00" $.Params.event_date . }}{{ end -}}
 {{- $ev := dict "@context" "https://schema.org" "@type" "MusicEvent" "name" (.Params.event_name | default .Title) "startDate" $start "eventStatus" "https://schema.org/EventScheduled" "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode" "description" $desc "image" (slice $img) "url" .Permalink "performer" (dict "@type" "Person" "name" "ヤザン・クワンチ" "url" (absURL "/about/")) "location" (dict "@type" "Place" "name" .Params.location_name "address" (dict "@type" "PostalAddress" "streetAddress" .Params.location_address "addressLocality" "調布市" "addressRegion" "東京都" "postalCode" (.Params.location_postal | default "") "addressCountry" "JP")) -}}
-{{- $end := "" -}}{{- with .Params.end_time }}{{ $end = printf "%sT%s:00+09:00" $.Params.event_date . }}{{ else }}{{ with .Params.start_time }}{{ $end = (time $start).Add (time.ParseDuration "90m") | time.Format "2006-01-02T15:04:05-07:00" }}{{ end }}{{ end -}}
+{{- $end := "" -}}{{- with .Params.end_time }}{{ $end = printf "%sT%s:00+09:00" $.Params.event_date . }}{{ else }}{{ with .Params.start_time }}{{ $end = (time $start).Add (time.ParseDuration "60m") | time.Format "2006-01-02T15:04:05-07:00" }}{{ end }}{{ end -}}
 {{- with $end }}{{ $ev = merge $ev (dict "endDate" .) }}{{ end -}}
 {{- with .Params.door_time }}{{ $ev = merge $ev (dict "doorTime" (printf "%sT%s:00+09:00" $.Params.event_date .)) }}{{ end -}}
-{{- with .Params.price }}{{ $ev = merge $ev (dict "offers" (dict "@type" "Offer" "price" (string .) "priceCurrency" "JPY" "availability" "https://schema.org/InStock" "url" $.Permalink "validFrom" ($.Date.Format "2006-01-02T15:04:05-07:00"))) }}{{ end -}}
+{{- with .Params.price }}{{ $ev = merge $ev (dict "offers" (dict "@type" "Offer" "price" (string .) "priceCurrency" "JPY" "availability" "https://schema.org/InStock" "url" $.Permalink "validFrom" ($.Params.offer_valid_from | default ($.Date.Format "2006-01-02T15:04:05-07:00")))) }}{{ end -}}
 {{- with .Params.organizer }}{{ $ev = merge $ev (dict "organizer" (dict "@type" "Organization" "name" . "url" ($.Params.organizer_url | default ""))) }}{{ end }}
     <script type="application/ld+json">{{ $ev | jsonify | safeJS }}</script>
 {{- end }}

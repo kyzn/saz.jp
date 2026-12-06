@@ -13,6 +13,7 @@ location_postal: "182-0024"
 door_time: "19:00"
 start_time: "19:30"
 price: 2000
+offer_valid_from: "2026-12-06T09:00:00+09:00"
 organizer: "風舎 by FUSHATHÉ"
 organizer_url: "https://www.instagram.com/fushathe_chofu/"
 tags:
