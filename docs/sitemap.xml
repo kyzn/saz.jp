@@ -2,10 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://saz.jp/songs/canakkale-icinde/</loc>
-    <lastmod>2026-05-25T00:00:00+09:00</lastmod>
+    <loc>https://saz.jp/concert/fusha2/</loc>
+    <lastmod>2026-12-06T12:00:00+09:00</lastmod>
+  </url><url>
+    <loc>https://saz.jp/concert/</loc>
+    <lastmod>2026-12-06T12:00:00+09:00</lastmod>
   </url><url>
     <loc>https://saz.jp/</loc>
+    <lastmod>2026-12-06T12:00:00+09:00</lastmod>
+  </url><url>
+    <loc>https://saz.jp/tags/</loc>
+    <lastmod>2026-12-06T12:00:00+09:00</lastmod>
+  </url><url>
+    <loc>https://saz.jp/tags/%E6%BC%94%E5%A5%8F/</loc>
+    <lastmod>2026-12-06T12:00:00+09:00</lastmod>
+  </url><url>
+    <loc>https://saz.jp/songs/canakkale-icinde/</loc>
     <lastmod>2026-05-25T00:00:00+09:00</lastmod>
   </url><url>
     <loc>https://saz.jp/songs/uskudara-gider-iken/</loc>
@@ -18,15 +30,6 @@
     <lastmod>2026-05-25T00:00:00+09:00</lastmod>
   </url><url>
     <loc>https://saz.jp/concert/fusha1/</loc>
-    <lastmod>2026-05-06T22:00:00+09:00</lastmod>
-  </url><url>
-    <loc>https://saz.jp/concert/</loc>
-    <lastmod>2026-05-06T22:00:00+09:00</lastmod>
-  </url><url>
-    <loc>https://saz.jp/tags/</loc>
-    <lastmod>2026-05-06T22:00:00+09:00</lastmod>
-  </url><url>
-    <loc>https://saz.jp/tags/%E6%BC%94%E5%A5%8F/</loc>
     <lastmod>2026-05-06T22:00:00+09:00</lastmod>
   </url><url>
     <loc>https://saz.jp/concert/den2/</loc>
