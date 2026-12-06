@@ -20,7 +20,7 @@ This is hugo repository for [saz.jp](https://saz.jp/). Generated content (publis
 
 - Generate `docs/` and commit
 
-      rm -rf docs/ && hugo -d docs/ && echo -n "saz.jp" > docs/CNAME && git add docs/ && git commit -m "generate docs"
+      trash docs && hugo -d docs && git add -A docs && git commit -m "generate docs"   (CNAME comes from static/)
 
 - Add a new post
 
