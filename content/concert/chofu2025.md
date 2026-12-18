@@ -25,5 +25,3 @@ tags:
 他の出演者の情報もこちらからご覧いただけますので、ぜひチェックしてみてください：[https://www.chofu-culture-community.org/events/archives/33020](https://www.chofu-culture-community.org/events/archives/33020)
 
 皆さまにお会いできるのを楽しみにしております！
-
-![](/images/2025chofuposter.jpg)
