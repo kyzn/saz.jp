@@ -6,12 +6,12 @@
 <a class="next-concert" href="{{ .RelPermalink }}" data-event-date="{{ .Params.event_date }}">
     {{- with $poster }}<img src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
     <div class="nc-body">
-        <div class="nc-label">次の演奏会</div>
-        <div class="nc-title">{{ .Params.event_name | default .Title }}</div>
+        <div class="nc-label">{{ if .Params.cancelled }}中止のお知らせ{{ else }}次の演奏会{{ end }}</div>
+        <div class="nc-title">{{ if .Params.cancelled }}【中止】{{ end }}{{ .Params.event_name | default .Title }}</div>
         <div class="nc-date">{{ partial "concert-date.html" . }}</div>
         {{- with .Params.event_time }}<div class="nc-date">{{ . }}</div>{{ end }}
         {{- with .Params.venue }}<div class="nc-venue">{{ . }}</div>{{ end }}
-        <div class="nc-more">詳細・ご予約 →</div>
+        <div class="nc-more">{{ if .Params.cancelled }}詳細 →{{ else }}詳細・ご予約 →{{ end }}</div>
     </div>
 </a>
 {{- end -}}

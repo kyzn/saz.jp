@@ -4,7 +4,7 @@
     <body>
         {{- partial "header.html" . -}}
         <main id="content">
-        {{- partial "next-concert-card.html" . -}}
+        {{- if .Site.Params.showNextConcert }}{{ partial "next-concert-card.html" . }}{{ end -}}
         {{- block "main" . }}{{- end }}
         </main>
         {{- partial "footer.html" . -}}

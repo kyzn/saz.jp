@@ -18,5 +18,5 @@
 ## サイト
 - [サズについて](https://saz.jp/saz/): 楽器サズ（バーラマ）の紹介
 - [プロフィール](https://saz.jp/about/): 演奏者について
-- [お知らせ](https://saz.jp/news/): 演奏会やラジオ出演の情報
+- [LIVE](https://saz.jp/news/): 演奏会やラジオ出演の情報
 - [2024/11/03 TBSラジオ「安住紳一郎の日曜天国」で放送されました](https://saz.jp/news/nichiten/)

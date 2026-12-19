@@ -8,11 +8,13 @@ locale = "ja-JP"
   copyright = "<center><a href=\"/\">© {year} ヤザン・クワンチ</a> · <a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\">CC BY 4.0</a></center>"
   dark = "auto"
   highlight = true
+  # 「次の演奏会」 banner at the top of every page: set to true to show it again
+  showNextConcert = false
 
 [menu]
   [[menu.main]]
     identifier = "お知らせ"
-    name = "お知らせ"
+    name = "LIVE"
     title = "演奏会やラジオ出演などの最新情報"
     url = "/news/"
     weight = 10
