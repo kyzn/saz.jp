@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ partial "saz-photo.html" (dict "src" "/images/home.jpg" "alt" "サズを演奏するヤザン・クワンチ") }}
+{{ if not .Params.hide_photo }}{{ partial "saz-photo.html" (dict "src" "/images/home.jpg" "alt" "サズを演奏するヤザン・クワンチ") }}{{ end }}
 
 {{ .Content }}
 {{ end }}

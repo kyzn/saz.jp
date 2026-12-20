@@ -12,7 +12,8 @@
 - [{{ .Title }}]({{ .Permalink }}){{ with .Params.description }}: {{ . }}{{ end }}
 {{ end }}
 ## サイト
-- [サズについて]({{ absURL "/saz/" }}): 楽器サズ（バーラマ）の紹介
+- [サズ]({{ absURL "/saz/" }}): 楽器サズ（バーラマ）の紹介
+- [トルコ]({{ absURL "/turkey/" }}): サズの故郷トルコの紹介
 - [プロフィール]({{ absURL "/about/" }}): 演奏者について
 - [出演情報]({{ absURL "/news/" }}): 演奏会やラジオ出演の情報
 {{ range where site.RegularPages "Section" "news" -}}

@@ -1,5 +1,6 @@
 +++
-title = "サズについて"
+title = "サズ"
+hide_photo = true  # delete this line to show the photo again
 +++
 
 {{< saz-photo src="/images/saz.jpg" alt="サズを演奏する様子" >}}

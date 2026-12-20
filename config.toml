@@ -20,8 +20,15 @@ locale = "ja-JP"
     weight = 10
 
   [[menu.main]]
+    identifier = "トルコ"
+    name = "トルコ"
+    title = "サズの故郷トルコの紹介"
+    url = "/turkey/"
+    weight = 35
+
+  [[menu.main]]
     identifier = "楽器"
-    name = "サズについて"
+    name = "サズ"
     title = "サズという楽器の紹介"
     url = "/saz/"
     weight = 20
