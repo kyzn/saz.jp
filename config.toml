@@ -14,7 +14,7 @@ locale = "ja-JP"
 [menu]
   [[menu.main]]
     identifier = "お知らせ"
-    name = "LIVE"
+    name = "出演情報"
     title = "演奏会やラジオ出演などの最新情報"
     url = "/news/"
     weight = 10

@@ -14,7 +14,7 @@
 ## サイト
 - [サズについて]({{ absURL "/saz/" }}): 楽器サズ（バーラマ）の紹介
 - [プロフィール]({{ absURL "/about/" }}): 演奏者について
-- [LIVE]({{ absURL "/news/" }}): 演奏会やラジオ出演の情報
+- [出演情報]({{ absURL "/news/" }}): 演奏会やラジオ出演の情報
 {{ range where site.RegularPages "Section" "news" -}}
 - [{{ .Title }}]({{ .Permalink }})
 {{ end -}}
